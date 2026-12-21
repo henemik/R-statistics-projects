@@ -22,4 +22,6 @@ This project explores survival analysis methods using clinical trial data. The a
 - Statistical inference
 - Model diagnostics
 
-## 
+## Files
+- `harkkatyökoodi.R` – R code
+- `harjoitustyö-elinaikamallit.pdf` – Project report
