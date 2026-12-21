@@ -23,3 +23,5 @@ This project explores survival analysis methods using clinical trial data. The a
 - Model diagnostics
 
 ## Files
+´harkkatyökoodi.R´ – R code used for data processing, modelling and visualisation.
+´harjoitustyö-elinaikamallit.pdf´ – Project report describing the analysis and results.
