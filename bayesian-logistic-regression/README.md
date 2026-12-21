@@ -23,5 +23,5 @@ This project explores Nokia mobile phone ownership in Finland using demographic 
 The results suggested that age and gender were associated with Nokia phone ownership. Older age groups had higher odds of owning a Nokia phone.
 
 ## Files
-- `analysis.R` – R code
-- `report.pdf` – Project report
+- `harkkatyö bayes.R` – R code
+- `bayesharkkatyo.pdf` – Project report
